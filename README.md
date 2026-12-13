@@ -4,12 +4,14 @@
 
 I'm a **junior full stack developer in training** at **ITS Academy Apulia Digital Maker**.
 
-I build real projects and take them all the way: design, code, review, release. **Android apps, websites and a web game** are already live or in use.  
+I build real projects and take them all the way: design, code, review, release. **Android apps, a web app, a website and a web game** are already live or in use.  
 I use **AI tools every day** to explore ideas, review code and debug faster, and every change still goes through my own judgement before it ships.
 
 <img src="assets/divider.svg" alt="" width="100%" height="4" />
 
 ## ⚡ Featured Projects
+- [**Ionio o Adriatico?**](https://ionioadriatico.pages.dev/) ([source](https://github.com/lorenzocaputodev/ionio-o-adriatico))  
+  In Salento the wind decides which sea is better: a **TypeScript web app (PWA)** that tells you whether to go to the Ionian or the Adriatic, for the coming days and for what you want to do, from swimming to kitesurfing, with the reason in one line and the right beaches nearby. Open-Meteo forecasts checked against ISPRA buoys, **in Italian and English**, works offline.
 - [**Portfolio**](https://lorenzocaputo.is-a.dev/en/) ([source](https://github.com/lorenzocaputodev/lorenzo-caputo-portfolio))  
   My personal website, built with Preact (React-compatible) and Vite, in Italian and English.
 - [**My Tracking App**](https://github.com/lorenzocaputodev/my_tracking_app) · [APK](https://github.com/lorenzocaputodev/my_tracking_app/releases/latest)  
@@ -31,6 +33,7 @@ I use **AI tools every day** to explore ideas, review code and debug faster, and
 <p align="left">
   <img src="assets/badges/java.svg" alt="Java" height="28" />
   <img src="assets/badges/javascript.svg" alt="JavaScript" height="28" />
+  <img src="assets/badges/typescript.svg" alt="TypeScript" height="28" />
   <img src="assets/badges/dart.svg" alt="Dart" height="28" />
 </p>
 
@@ -70,7 +73,7 @@ I use **AI tools every day** to explore ideas, review code and debug faster, and
 
 ## 🧭 What I'm working on
 
-- **Full-stack, step by step:** OOP in Java, REST APIs with Spring and microservices basics on the backend; React and Flutter on the frontend.
+- **Full-stack, step by step:** OOP in Java, REST APIs with Spring and microservices basics on the backend; React, Flutter and TypeScript on the frontend.
 - **AI-assisted development:** I work with AI agents from the CLI every day, mainly **Claude Code**, plus Codex CLI and Antigravity, for code review, debugging, tests and docs. I give them the right context and check everything they produce. Next step: integrating AI into my own apps.
 - **Testing & security basics:** unit tests with JUnit, secure-coding fundamentals and GDPR basics from my ITS course.
 - **Hardware:** PC repair and custom builds for friends and family since I was a kid, plus a robotics, 3D printing and laser cutting course (C/C++).
