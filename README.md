@@ -17,7 +17,7 @@ I use **AI tools every day** to explore ideas, review code and debug faster, and
 - [**Allergy Radar**](https://github.com/lorenzocaputodev/allergy_radar) · [APK](https://github.com/lorenzocaputodev/allergy_radar/releases/latest)  
   A Flutter app for Android with **local pollen levels across Italy**, a symptom diary and alerts, based on Open-Meteo and ISPRA POLLnet data.
 - [**Ionio o Adriatico?**](https://ionioadriatico.pages.dev/) ([source](https://github.com/lorenzocaputodev/ionio-o-adriatico))  
-  In Salento the wind decides which sea is better: a **TypeScript web app (PWA)** that tells you whether to go to the Ionian or the Adriatic, for the coming days and for what you want to do, from swimming to kitesurfing, with the reason in one line and the right beaches nearby. Open-Meteo forecasts checked against ISPRA buoys, **in Italian and English**, works offline.
+  A **TypeScript web app (PWA)** for Salento that tells you whether to go to the Ionian or the Adriatic, for the coming days and for what you want to do, from swimming to kitesurfing: it weighs wind, waves, sky, rain and temperatures, gives the reason in one line and points you to the right places nearby. Open-Meteo forecasts checked against ISPRA buoys, **in Italian and English**, works offline.
 - **Sincro** (private)  
   An Android app for couples built with Flutter and Supabase: a daily game for two where each partner makes a choice and the Collision reveals the two choices once both have answered, with encrypted notes and a home-screen widget.
 - **Mhèna meh!** (private)  
