@@ -102,4 +102,4 @@ I use **AI tools every day** to explore ideas, review code and debug faster, and
   <img src="https://raw.githubusercontent.com/lorenzocaputodev/lorenzocaputodev/output/snake.svg" alt="Contribution snake" />
 </picture>
 
-<p align="center"><sub><i>"Talk is cheap. Show me the code." — Linus Torvalds</i></sub></p>
+<p align="center"><sub><i>"Talk is cheap. Show me the code." (Linus Torvalds)</i></sub></p>
